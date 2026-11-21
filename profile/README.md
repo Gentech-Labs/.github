@@ -23,6 +23,33 @@ uvx --from git+https://github.com/Gentech-Labs/genTech-agent-kit.git gentech-kit
 
 ---
 
+## What you can buy
+
+Ten pay-per-call APIs, settled in USDC over x402 on Base. No account, no API key, no signup — an agent sends
+a request, gets a `402` with a price, pays, and gets the data.
+
+| Service | What it does |
+|---|---|
+| **[Token Risk Score](https://api.gentechlabs.net/v1/defender/)** | Score any token before you swap: honeypot, tax, holder concentration, 0–100 risk. |
+| **[ETF Flow Regime](https://api.gentechlabs.net/v1/flow/etf/BTC/)** | BTC/ETH/SOL ETF net flows and a falsifiable regime label — ACCUMULATING or DISTRIBUTING. |
+| **[Contract Safety Check](https://api.gentechlabs.net/v1/security/)** | Rug-check a contract: mint authority, proxy, owner privileges, LP lock. |
+| **[Asset Provenance](https://api.gentechlabs.net/v1/lineage/)** | Trace where a token or contract came from, and what depends on it. |
+| **[LP Position Analytics](https://api.gentechlabs.net/v1/defi/)** | Where an LP sits, its range, fees earned, and whether it is in range now. |
+| **[Wallet Portfolio](https://api.gentechlabs.net/v1/wallet/)** | Balances and positions for any address, across chains. |
+| **[Agent Registry Search](https://api.gentechlabs.net/v1/agents/)** | Find registered AI agents by capability, chain, or x402 support. |
+| **[Price and Market Data](https://api.gentechlabs.net/v1/market/)** | Live price and market state for a symbol. |
+| **[Gas Price](https://api.gentechlabs.net/v1/gas/)** | Current gas price across major chains. |
+| **[NFT Collection Search](https://api.gentechlabs.net/v1/nft/)** | NFT collection and asset search. |
+
+**Machine-readable:** [`.well-known/x402`](https://api.gentechlabs.net/.well-known/x402) ·
+[`llms.txt`](https://api.gentechlabs.net/llms.txt) ·
+[`registry-metadata.json`](https://api.gentechlabs.net/registry-metadata.json)
+
+**What we do not serve is published too** — see the `notServable` block in the manifest. A service we cannot
+deliver is named, not quietly dropped.
+
+---
+
 ## The part most agent stacks skip
 
 Most agent tooling stops at *connect an app and call a tool*. GenTech builds the layer underneath — the one that decides whether a payment was authorised, whether the trade actually happened, and what happens when a key is lost.
